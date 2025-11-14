@@ -179,7 +179,7 @@ We need to _build_ this tool for your _host_ architecture (i.e. your computer).
 
 * `cd` to your `VSARM` folder and `clone` the `OpenOCD` repository:
 ```bash
-git clone https://github.com/raspberrypi/openocd.git --branch rp2040 --depth=1
+git clone https://github.com/raspberrypi/openocd.git --branch master --depth=1
 ```
 The following sequence will build the `OpenOCD` from source for your system. Execute these in order.
 ```bash
@@ -262,7 +262,7 @@ sudo apt install automake autoconf build-essential texinfo libtool libftdi-dev l
 ```
 * `cd` to your `VSARM` folder and `clone` the `OpenOCD` repository:
 ```bash
-git clone https://github.com/raspberrypi/openocd.git --branch rp2040 --depth=1
+git clone https://github.com/raspberrypi/openocd.git --branch master --depth=1
 ```
 The following sequence will build the `OpenOCD` from source for your system. Execute these in order.
 ```bash
