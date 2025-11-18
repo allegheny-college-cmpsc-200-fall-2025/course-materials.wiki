@@ -79,6 +79,12 @@ To write programs on a non-`ARM` PC for use with `ARM` systems, we need to insta
 brew install --cask gcc-arm-embedded
 ```
 
+In addition to the cross compiler, we'll need to install a debugging software known as GDB. To do so:
+
+```bash
+brew install gdb
+```
+
 ##### `CMake`
 
 `CMake` automates building and testing of `C` language family programs; it is not a build system itself, but generates build files 
@@ -329,25 +335,6 @@ which arm-none-eabi-gcc
 |`cmake.cmakePath` | Path to `cmake` executable |
 |`cortex-debug.openocdPath`| Path to compiled `OpenOCD` binary |
 |`cortex-debug.gdbPath`| Path to `gdb` or `gdb-multiarch` (`gdb-multiarch` preferred) |
-
-###### Mac `M1`/`M2` note
-
-If you have an `M1` or `M2` mac, see the following `gist`:
-
-* [Apple M1 ARM GDB Build from Source with Python Support](https://gist.github.com/dluman/d121472beef219f456417ee0b7647840)
-
-To use this script:
-
-* make a `gdb` folder in your `VSARM` folder
-* copy and paste the script into a new file called `build.sh`
-* run the file from your terminal by typing `sh build.sh`
-* follow the instructions in the comments at the top of the `build.sh` script file
-
-Anywhere that you need to supply a value for `gdb`, use the path to the `gdb` folder just created.
-
-For most users, the above script will work. However, there are some cases where we need to add an extra flag to the list of flags in the script. 
-For users encountering a failing build due to a "prototype" error, add the `-Wno-strict-prototypes` flag to the list included in the comment at 
-the top of the build script.
 
 ###### Windows note
 
